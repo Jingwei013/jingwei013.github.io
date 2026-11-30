@@ -1,105 +1,112 @@
 {
-  "updated": "2026-11-29 08:06 UTC",
-  "total": 14,
+  "updated": "2026-11-30 09:13 UTC",
+  "total": 15,
   "today_count": 0,
   "papers": [
     {
-      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-      "date": "2026-11-25",
-      "id": "2611.34944v1",
-      "abstract": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene,",
-      "url": "https://arxiv.org/abs/2611.34944v1"
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "date": "2026-11-27",
+      "id": "2611.37957v1",
+      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for",
+      "url": "https://arxiv.org/abs/2611.37957v1"
     },
     {
-      "title": "Tracking Any Point with Agentic Visual Reasoning",
-      "date": "2026-11-25",
-      "id": "2611.34943v1",
-      "abstract": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challengin",
-      "url": "https://arxiv.org/abs/2611.34943v1"
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "date": "2026-11-27",
+      "id": "2611.37956v1",
+      "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They projec",
+      "url": "https://arxiv.org/abs/2611.37956v1"
     },
     {
-      "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-      "date": "2026-11-25",
-      "id": "2611.34941v1",
-      "abstract": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible",
-      "url": "https://arxiv.org/abs/2611.34941v1"
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "date": "2026-11-27",
+      "id": "2611.37954v1",
+      "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D traj",
+      "url": "https://arxiv.org/abs/2611.37954v1"
     },
     {
-      "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
-      "date": "2026-11-25",
-      "id": "2611.34932v1",
-      "abstract": "Robots operating in previously mapped spaces must localize accurately despite moving people and rearranged objects. Most localization pipelines match the query against a sparse set of captured referen",
-      "url": "https://arxiv.org/abs/2611.34932v1"
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "date": "2026-11-27",
+      "id": "2611.37955v1",
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann",
+      "url": "https://arxiv.org/abs/2611.37955v1"
     },
     {
-      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-      "date": "2026-11-25",
-      "id": "2611.34925v1",
-      "abstract": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real dat",
-      "url": "https://arxiv.org/abs/2611.34925v1"
+      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+      "date": "2026-11-27",
+      "id": "2611.37888v1",
+      "abstract": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed fli",
+      "url": "https://arxiv.org/abs/2611.37888v1"
     },
     {
-      "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
-      "date": "2026-11-25",
-      "id": "2611.34915v1",
-      "abstract": "Vision-language models (VLMs) enable robots to reason about semantic and spatio-temporal context, verify task-relevant objects, and guide sensing and navigation. Persistent memory can reduce redundant",
-      "url": "https://arxiv.org/abs/2611.34915v1"
+      "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+      "date": "2026-11-27",
+      "id": "2611.37799v1",
+      "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular desi",
+      "url": "https://arxiv.org/abs/2611.37799v1"
     },
     {
-      "title": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
-      "date": "2026-11-25",
-      "id": "2611.34945v1",
-      "abstract": "While wearable displays can bring digital workspaces anywhere, interaction remains limited by mid-air gestures that lack tactile feedback and induce fatigue, or controllers that are cumbersome to carr",
-      "url": "https://arxiv.org/abs/2611.34945v1"
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "date": "2026-11-27",
+      "id": "2611.37947v1",
+      "abstract": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa",
+      "url": "https://arxiv.org/abs/2611.37947v1"
     },
     {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-      "date": "2026-11-25",
-      "id": "2611.34942v1",
-      "abstract": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter an",
-      "url": "https://arxiv.org/abs/2611.34942v1"
+      "title": "Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models",
+      "date": "2026-11-27",
+      "id": "2611.37772v1",
+      "abstract": "A hallmark of intelligence is the ability to make reliable decisions even when the same evidence takes a different form. Can language-model agents do this consistently? Across 59 model versions, we co",
+      "url": "https://arxiv.org/abs/2611.37772v1"
     },
     {
-      "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
-      "date": "2026-11-25",
-      "id": "2611.34914v1",
-      "abstract": "Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry",
-      "url": "https://arxiv.org/abs/2611.34914v1"
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "date": "2026-11-27",
+      "id": "2611.37948v1",
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling",
+      "url": "https://arxiv.org/abs/2611.37948v1"
     },
     {
-      "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-      "date": "2026-11-25",
-      "id": "2611.34864v1",
-      "abstract": "Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additiona",
-      "url": "https://arxiv.org/abs/2611.34864v1"
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "date": "2026-11-27",
+      "id": "2611.37854v1",
+      "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonst",
+      "url": "https://arxiv.org/abs/2611.37854v1"
     },
     {
-      "title": "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?",
-      "date": "2026-11-25",
-      "id": "2611.34823v1",
-      "abstract": "Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models. Before these models can support early-grade literacy in such",
-      "url": "https://arxiv.org/abs/2611.34823v1"
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "date": "2026-11-27",
+      "id": "2611.37917v1",
+      "abstract": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to act",
+      "url": "https://arxiv.org/abs/2611.37917v1"
     },
     {
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "date": "2026-11-25",
-      "id": "2611.34928v1",
-      "abstract": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare unde",
-      "url": "https://arxiv.org/abs/2611.34928v1"
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "date": "2026-11-27",
+      "id": "2611.37906v1",
+      "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptab",
+      "url": "https://arxiv.org/abs/2611.37906v1"
     },
     {
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "date": "2026-11-25",
-      "id": "2611.34934v1",
-      "abstract": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We ev",
-      "url": "https://arxiv.org/abs/2611.34934v1"
+      "title": "Localisation/delocalisation of random height functions on (random) trees",
+      "date": "2026-11-27",
+      "id": "2611.37939v1",
+      "abstract": "We consider integer-valued random height functions (gradient models) on trees pinned to zero on a random subset of leaves, and study the distribution of the height at the root of the tree. More precis",
+      "url": "https://arxiv.org/abs/2611.37939v1"
     },
     {
-      "title": "A Mesh for Every Moment",
-      "date": "2026-11-25",
-      "id": "2611.34939v1",
-      "abstract": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing d",
-      "url": "https://arxiv.org/abs/2611.34939v1"
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "date": "2026-11-27",
+      "id": "2611.37942v1",
+      "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese",
+      "url": "https://arxiv.org/abs/2611.37942v1"
+    },
+    {
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "date": "2026-11-27",
+      "id": "2611.37946v1",
+      "abstract": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unk",
+      "url": "https://arxiv.org/abs/2611.37946v1"
     }
   ]
 }
