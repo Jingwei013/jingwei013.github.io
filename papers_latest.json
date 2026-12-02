@@ -1,126 +1,140 @@
 {
-  "updated": "2026-12-01 16:49 UTC",
-  "total": 17,
+  "updated": "2026-12-02 22:12 UTC",
+  "total": 19,
   "today_count": 0,
   "papers": [
     {
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "date": "2026-11-30",
-      "id": "2611.41910v1",
-      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
-      "url": "https://arxiv.org/abs/2611.41910v1"
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "date": "2026-12-01",
+      "id": "2612.02457v1",
+      "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence ma",
+      "url": "https://arxiv.org/abs/2612.02457v1"
     },
     {
-      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-      "date": "2026-11-30",
-      "id": "2611.41909v1",
-      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle",
-      "url": "https://arxiv.org/abs/2611.41909v1"
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "date": "2026-12-01",
+      "id": "2612.02456v1",
+      "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
+      "url": "https://arxiv.org/abs/2612.02456v1"
     },
     {
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "date": "2026-11-30",
-      "id": "2611.41908v1",
-      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
-      "url": "https://arxiv.org/abs/2611.41908v1"
+      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "date": "2026-12-01",
+      "id": "2612.02454v1",
+      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framewor",
+      "url": "https://arxiv.org/abs/2612.02454v1"
     },
     {
-      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
-      "date": "2026-11-30",
-      "id": "2611.41903v1",
-      "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, servin",
-      "url": "https://arxiv.org/abs/2611.41903v1"
+      "title": "The Forest from the Trees: Lessons for Public-Sector Deployment from an Academic Collaboration with NYC Department of Parks and Recreation",
+      "date": "2026-12-01",
+      "id": "2612.02312v1",
+      "abstract": "Recent developments in computational methods, publicly available government administrative data, and willing public agency collaborators have created opportunities for research to improve public-secto",
+      "url": "https://arxiv.org/abs/2612.02312v1"
     },
     {
-      "title": "Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics",
-      "date": "2026-11-30",
-      "id": "2611.41900v1",
-      "abstract": "Accurate timekeeping underpins precision measurement and navigation and enables the temporal coordination of biological processes. At microscopic scales, time can be inferred from stochastic events, w",
-      "url": "https://arxiv.org/abs/2611.41900v1"
+      "title": "Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling",
+      "date": "2026-12-01",
+      "id": "2612.02311v1",
+      "abstract": "Autonomous off-road vehicles must avoid obstacles while maintaining progress despite uncertain terrain-dependent dynamics. Motion prediction errors can accumulate over a maneuver, making accurate unce",
+      "url": "https://arxiv.org/abs/2612.02311v1"
     },
     {
-      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
-      "date": "2026-11-30",
-      "id": "2611.41904v1",
-      "abstract": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pr",
-      "url": "https://arxiv.org/abs/2611.41904v1"
+      "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
+      "date": "2026-12-01",
+      "id": "2612.02299v1",
+      "abstract": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range th",
+      "url": "https://arxiv.org/abs/2612.02299v1"
     },
     {
-      "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
-      "date": "2026-11-30",
-      "id": "2611.41912v1",
-      "abstract": "The quality of JWST observations has opened a new frontier in exoplanet atmospheric characterisation, enabling transmission spectroscopy to directly resolve the terminator and probe atmospheric dynami",
-      "url": "https://arxiv.org/abs/2611.41912v1"
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "date": "2026-12-01",
+      "id": "2612.02447v1",
+      "abstract": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large",
+      "url": "https://arxiv.org/abs/2612.02447v1"
     },
     {
-      "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
-      "date": "2026-11-30",
-      "id": "2611.41827v1",
-      "abstract": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, pre",
-      "url": "https://arxiv.org/abs/2611.41827v1"
+      "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
+      "date": "2026-12-01",
+      "id": "2612.02444v1",
+      "abstract": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave",
+      "url": "https://arxiv.org/abs/2612.02444v1"
     },
     {
-      "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
-      "date": "2026-11-30",
-      "id": "2611.41807v1",
-      "abstract": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a subs",
-      "url": "https://arxiv.org/abs/2611.41807v1"
+      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+      "date": "2026-12-01",
+      "id": "2612.02450v1",
+      "abstract": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and ",
+      "url": "https://arxiv.org/abs/2612.02450v1"
     },
     {
-      "title": "Joint User Association and Beamforming in Multicast MmWave MIMO Networks: An RL-Based Approach",
-      "date": "2026-11-30",
-      "id": "2611.41868v1",
-      "abstract": "In this paper, the problem of maximizing the sum rate of multicast groups in a multi-base station (BS) cooperative millimeter wave (mmWave) multicast communication system is studied. In the considered",
-      "url": "https://arxiv.org/abs/2611.41868v1"
+      "title": "WASD: Writing Agents Steer Dreams",
+      "date": "2026-12-01",
+      "id": "2612.02446v1",
+      "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st",
+      "url": "https://arxiv.org/abs/2612.02446v1"
     },
     {
-      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-      "date": "2026-11-30",
-      "id": "2611.41846v1",
-      "abstract": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable",
-      "url": "https://arxiv.org/abs/2611.41846v1"
+      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
+      "date": "2026-12-01",
+      "id": "2612.02433v1",
+      "abstract": "Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progre",
+      "url": "https://arxiv.org/abs/2612.02433v1"
     },
     {
-      "title": "Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections",
-      "date": "2026-11-30",
-      "id": "2611.41730v1",
-      "abstract": "Changing a robot's gripper can reduce manipulation success even when the task stays the same. We tested public checkpoints from five vision-language-action (VLA) policies in LIBERO simulation. Swappin",
-      "url": "https://arxiv.org/abs/2611.41730v1"
+      "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+      "date": "2026-12-01",
+      "id": "2612.02385v1",
+      "abstract": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, li",
+      "url": "https://arxiv.org/abs/2612.02385v1"
     },
     {
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "date": "2026-11-30",
-      "id": "2611.41906v1",
-      "abstract": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
-      "url": "https://arxiv.org/abs/2611.41906v1"
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "date": "2026-12-01",
+      "id": "2612.02290v1",
+      "abstract": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robo",
+      "url": "https://arxiv.org/abs/2612.02290v1"
     },
     {
-      "title": "Quantum limits of adiabatic drift filtering",
-      "date": "2026-11-30",
-      "id": "2611.41911v1",
-      "abstract": "The transverse adiabatic drift filter takes a charged particle's transverse kinetic energy down an exponential magnetic profile --- keV to sub-eV within a meter --- while a crossed electrostatic field",
-      "url": "https://arxiv.org/abs/2611.41911v1"
+      "title": "Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal",
+      "date": "2026-12-01",
+      "id": "2612.02162v1",
+      "abstract": "Decoherence in superconducting systems limits device performance and remains central to understanding the pseudogap and anomalous metallicity near quantum criticality. Recent experiments have identifi",
+      "url": "https://arxiv.org/abs/2612.02162v1"
     },
     {
-      "title": "How Many Structure Functions Characterize Heavy-Quark Fragmentation in the Transverse Plane?",
-      "date": "2026-11-30",
-      "id": "2611.41886v1",
-      "abstract": "We extend the spin density matrix formalism developed in arXiv:2305.15461 to study the transverse-momentum-dependent (TMD) fragmentation functions (FFs) of polarized heavy hadrons. Heavy-quark spin sy",
-      "url": "https://arxiv.org/abs/2611.41886v1"
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "date": "2026-12-01",
+      "id": "2612.02448v1",
+      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,",
+      "url": "https://arxiv.org/abs/2612.02448v1"
     },
     {
-      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
-      "date": "2026-11-30",
-      "id": "2611.41905v1",
-      "abstract": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) of",
-      "url": "https://arxiv.org/abs/2611.41905v1"
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "date": "2026-12-01",
+      "id": "2612.02437v1",
+      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos",
+      "url": "https://arxiv.org/abs/2612.02437v1"
     },
     {
-      "title": "A proof of Minh's conjecture",
-      "date": "2026-11-30",
-      "id": "2611.41902v1",
-      "abstract": "We prove Minh's conjecture that, over any field, the ordinary and symbolic powers of the edge ideal of a finite simple graph have the same Castelnuovo--Mumford regularity at every positive exponent. W",
-      "url": "https://arxiv.org/abs/2611.41902v1"
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "date": "2026-12-01",
+      "id": "2612.02436v1",
+      "abstract": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe",
+      "url": "https://arxiv.org/abs/2612.02436v1"
+    },
+    {
+      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+      "date": "2026-12-01",
+      "id": "2612.02452v1",
+      "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training ",
+      "url": "https://arxiv.org/abs/2612.02452v1"
+    },
+    {
+      "title": "Graph Minor Decomposition in Almost-Linear Time",
+      "date": "2026-12-01",
+      "id": "2612.02453v1",
+      "abstract": "The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm ",
+      "url": "https://arxiv.org/abs/2612.02453v1"
     }
   ]
 }
