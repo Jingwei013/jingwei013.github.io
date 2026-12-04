@@ -1,140 +1,98 @@
 {
-  "updated": "2026-12-02 22:12 UTC",
-  "total": 19,
+  "updated": "2026-12-04 01:35 UTC",
+  "total": 13,
   "today_count": 0,
   "papers": [
     {
-      "title": "MARS: Segment Anything via Correspondence Matching",
-      "date": "2026-12-01",
-      "id": "2612.02457v1",
-      "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence ma",
-      "url": "https://arxiv.org/abs/2612.02457v1"
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "date": "2026-12-02",
+      "id": "2612.04361v1",
+      "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
+      "url": "https://arxiv.org/abs/2612.04361v1"
     },
     {
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "date": "2026-12-01",
-      "id": "2612.02456v1",
-      "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
-      "url": "https://arxiv.org/abs/2612.02456v1"
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "date": "2026-12-02",
+      "id": "2612.04359v1",
+      "abstract": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with vie",
+      "url": "https://arxiv.org/abs/2612.04359v1"
     },
     {
-      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
-      "date": "2026-12-01",
-      "id": "2612.02454v1",
-      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framewor",
-      "url": "https://arxiv.org/abs/2612.02454v1"
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "date": "2026-12-02",
+      "id": "2612.04357v1",
+      "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
+      "url": "https://arxiv.org/abs/2612.04357v1"
     },
     {
-      "title": "The Forest from the Trees: Lessons for Public-Sector Deployment from an Academic Collaboration with NYC Department of Parks and Recreation",
-      "date": "2026-12-01",
-      "id": "2612.02312v1",
-      "abstract": "Recent developments in computational methods, publicly available government administrative data, and willing public agency collaborators have created opportunities for research to improve public-secto",
-      "url": "https://arxiv.org/abs/2612.02312v1"
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "date": "2026-12-02",
+      "id": "2612.04362v1",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i",
+      "url": "https://arxiv.org/abs/2612.04362v1"
     },
     {
-      "title": "Risk-Aware Off-Road Obstacle Avoidance With Coherent Gaussian-Process Sampling",
-      "date": "2026-12-01",
-      "id": "2612.02311v1",
-      "abstract": "Autonomous off-road vehicles must avoid obstacles while maintaining progress despite uncertain terrain-dependent dynamics. Motion prediction errors can accumulate over a maneuver, making accurate unce",
-      "url": "https://arxiv.org/abs/2612.02311v1"
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "date": "2026-12-02",
+      "id": "2612.04328v1",
+      "abstract": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i",
+      "url": "https://arxiv.org/abs/2612.04328v1"
     },
     {
-      "title": "Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips",
-      "date": "2026-12-01",
-      "id": "2612.02299v1",
-      "abstract": ": This paper proposes and analyzes significant new applications of AlGaN/sapphire photonic integrated circuits (PICs) and optoelectronic integrated chips that operate within the UV wavelength range th",
-      "url": "https://arxiv.org/abs/2612.02299v1"
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "date": "2026-12-02",
+      "id": "2612.04358v1",
+      "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predi",
+      "url": "https://arxiv.org/abs/2612.04358v1"
     },
     {
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "date": "2026-12-01",
-      "id": "2612.02447v1",
-      "abstract": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large",
-      "url": "https://arxiv.org/abs/2612.02447v1"
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "date": "2026-12-02",
+      "id": "2612.04327v1",
+      "abstract": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst",
+      "url": "https://arxiv.org/abs/2612.04327v1"
     },
     {
-      "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
-      "date": "2026-12-01",
-      "id": "2612.02444v1",
-      "abstract": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave",
-      "url": "https://arxiv.org/abs/2612.02444v1"
+      "title": "When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization",
+      "date": "2026-12-02",
+      "id": "2612.04270v1",
+      "abstract": "The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agent tools built on them. We ask: do these structures help find the ",
+      "url": "https://arxiv.org/abs/2612.04270v1"
     },
     {
-      "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
-      "date": "2026-12-01",
-      "id": "2612.02450v1",
-      "abstract": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and ",
-      "url": "https://arxiv.org/abs/2612.02450v1"
+      "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
+      "date": "2026-12-02",
+      "id": "2612.04245v1",
+      "abstract": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for s",
+      "url": "https://arxiv.org/abs/2612.04245v1"
     },
     {
-      "title": "WASD: Writing Agents Steer Dreams",
-      "date": "2026-12-01",
-      "id": "2612.02446v1",
-      "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st",
-      "url": "https://arxiv.org/abs/2612.02446v1"
+      "title": "Thermal Machian Mobility in Fracton-Dipole Matter",
+      "date": "2026-12-02",
+      "id": "2612.04203v1",
+      "abstract": "Each carrier hop in a reversible one-dimensional dipole-conserving gas writes compensating polarization into a shared field of diffusivity $r$. Polarization return limits the isolated mean-square disp",
+      "url": "https://arxiv.org/abs/2612.04203v1"
     },
     {
-      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
-      "date": "2026-12-01",
-      "id": "2612.02433v1",
-      "abstract": "Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progre",
-      "url": "https://arxiv.org/abs/2612.02433v1"
+      "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
+      "date": "2026-12-02",
+      "id": "2612.04141v1",
+      "abstract": "Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating f",
+      "url": "https://arxiv.org/abs/2612.04141v1"
     },
     {
-      "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
-      "date": "2026-12-01",
-      "id": "2612.02385v1",
-      "abstract": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, li",
-      "url": "https://arxiv.org/abs/2612.02385v1"
+      "title": "Lightning Context Parallel",
+      "date": "2026-12-02",
+      "id": "2612.04363v1",
+      "abstract": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep th",
+      "url": "https://arxiv.org/abs/2612.04363v1"
     },
     {
-      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
-      "date": "2026-12-01",
-      "id": "2612.02290v1",
-      "abstract": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robo",
-      "url": "https://arxiv.org/abs/2612.02290v1"
-    },
-    {
-      "title": "Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal",
-      "date": "2026-12-01",
-      "id": "2612.02162v1",
-      "abstract": "Decoherence in superconducting systems limits device performance and remains central to understanding the pseudogap and anomalous metallicity near quantum criticality. Recent experiments have identifi",
-      "url": "https://arxiv.org/abs/2612.02162v1"
-    },
-    {
-      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "date": "2026-12-01",
-      "id": "2612.02448v1",
-      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,",
-      "url": "https://arxiv.org/abs/2612.02448v1"
-    },
-    {
-      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "date": "2026-12-01",
-      "id": "2612.02437v1",
-      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos",
-      "url": "https://arxiv.org/abs/2612.02437v1"
-    },
-    {
-      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-      "date": "2026-12-01",
-      "id": "2612.02436v1",
-      "abstract": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe",
-      "url": "https://arxiv.org/abs/2612.02436v1"
-    },
-    {
-      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-      "date": "2026-12-01",
-      "id": "2612.02452v1",
-      "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training ",
-      "url": "https://arxiv.org/abs/2612.02452v1"
-    },
-    {
-      "title": "Graph Minor Decomposition in Almost-Linear Time",
-      "date": "2026-12-01",
-      "id": "2612.02453v1",
-      "abstract": "The Robertson--Seymour structure theorem describes every graph excluding a fixed minor as a tree of graphs that are almost embeddable in surfaces. We give a deterministic almost-linear-time algorithm ",
-      "url": "https://arxiv.org/abs/2612.02453v1"
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "date": "2026-12-02",
+      "id": "2612.04360v1",
+      "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action q",
+      "url": "https://arxiv.org/abs/2612.04360v1"
     }
   ]
 }
