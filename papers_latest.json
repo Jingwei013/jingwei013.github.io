@@ -1,98 +1,147 @@
 {
-  "updated": "2026-12-04 01:35 UTC",
-  "total": 13,
+  "updated": "2026-12-05 08:36 UTC",
+  "total": 20,
   "today_count": 0,
   "papers": [
     {
-      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-      "date": "2026-12-02",
-      "id": "2612.04361v1",
-      "abstract": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
-      "url": "https://arxiv.org/abs/2612.04361v1"
+      "title": "Agentic Geometric Perception",
+      "date": "2026-12-03",
+      "id": "2612.06322v1",
+      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+      "url": "https://arxiv.org/abs/2612.06322v1"
     },
     {
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-      "date": "2026-12-02",
-      "id": "2612.04359v1",
-      "abstract": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with vie",
-      "url": "https://arxiv.org/abs/2612.04359v1"
+      "title": "Linear? Representation? Hypothesis?",
+      "date": "2026-12-03",
+      "id": "2612.06321v1",
+      "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
+      "url": "https://arxiv.org/abs/2612.06321v1"
     },
     {
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "date": "2026-12-02",
-      "id": "2612.04357v1",
-      "abstract": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
-      "url": "https://arxiv.org/abs/2612.04357v1"
+      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+      "date": "2026-12-03",
+      "id": "2612.06320v1",
+      "abstract": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con",
+      "url": "https://arxiv.org/abs/2612.06320v1"
     },
     {
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "date": "2026-12-02",
-      "id": "2612.04362v1",
-      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We i",
-      "url": "https://arxiv.org/abs/2612.04362v1"
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "date": "2026-12-03",
+      "id": "2612.06306v1",
+      "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric ne",
+      "url": "https://arxiv.org/abs/2612.06306v1"
     },
     {
-      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-      "date": "2026-12-02",
-      "id": "2612.04328v1",
-      "abstract": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i",
-      "url": "https://arxiv.org/abs/2612.04328v1"
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "date": "2026-12-03",
+      "id": "2612.06297v1",
+      "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interac",
+      "url": "https://arxiv.org/abs/2612.06297v1"
     },
     {
-      "title": "SomaWAM: Learning How the Body Meets the World",
-      "date": "2026-12-02",
-      "id": "2612.04358v1",
-      "abstract": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predi",
-      "url": "https://arxiv.org/abs/2612.04358v1"
+      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+      "date": "2026-12-03",
+      "id": "2612.06237v1",
+      "abstract": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tra",
+      "url": "https://arxiv.org/abs/2612.06237v1"
     },
     {
-      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-      "date": "2026-12-02",
-      "id": "2612.04327v1",
-      "abstract": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst",
-      "url": "https://arxiv.org/abs/2612.04327v1"
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "date": "2026-12-03",
+      "id": "2612.06304v1",
+      "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
+      "url": "https://arxiv.org/abs/2612.06304v1"
     },
     {
-      "title": "When Structure Hurts and Meaning Helps: Auditing the Gemma 4 Code Graph for Bug Localization",
-      "date": "2026-12-02",
-      "id": "2612.04270v1",
-      "abstract": "The Gemma 4 Developer Agent competition ships a code graph and 256-dimensional node embeddings for every task, together with three agent tools built on them. We ask: do these structures help find the ",
-      "url": "https://arxiv.org/abs/2612.04270v1"
+      "title": "Learning to Learn Experiential Knowledge",
+      "date": "2026-12-03",
+      "id": "2612.06319v1",
+      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
+      "url": "https://arxiv.org/abs/2612.06319v1"
     },
     {
-      "title": "Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility",
-      "date": "2026-12-02",
-      "id": "2612.04245v1",
-      "abstract": "This paper presents an approach to scalable machine learning (ML)-based data fusion and prediction of shared mobility, and its use in intermodal trip planning, to achieve highly reliable routing for s",
-      "url": "https://arxiv.org/abs/2612.04245v1"
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "date": "2026-12-03",
+      "id": "2612.06318v1",
+      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
+      "url": "https://arxiv.org/abs/2612.06318v1"
     },
     {
-      "title": "Thermal Machian Mobility in Fracton-Dipole Matter",
-      "date": "2026-12-02",
-      "id": "2612.04203v1",
-      "abstract": "Each carrier hop in a reversible one-dimensional dipole-conserving gas writes compensating polarization into a shared field of diffusivity $r$. Polarization return limits the isolated mean-square disp",
-      "url": "https://arxiv.org/abs/2612.04203v1"
+      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+      "date": "2026-12-03",
+      "id": "2612.06188v1",
+      "abstract": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industr",
+      "url": "https://arxiv.org/abs/2612.06188v1"
     },
     {
-      "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
-      "date": "2026-12-02",
-      "id": "2612.04141v1",
-      "abstract": "Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating f",
-      "url": "https://arxiv.org/abs/2612.04141v1"
+      "title": "Fast GDOP-Aware GNSS/LEO Measurement Selection via Cached Tetrahedral-Volume Geometry",
+      "date": "2026-12-03",
+      "id": "2612.06152v1",
+      "abstract": "Redundant Global Navigation Satellite System (GNSS) and emerging Low Earth Orbit Positioning, Navigation, and Timing (LEO PNT) architectures can provide substantially more range measurements than requ",
+      "url": "https://arxiv.org/abs/2612.06152v1"
     },
     {
-      "title": "Lightning Context Parallel",
-      "date": "2026-12-02",
-      "id": "2612.04363v1",
-      "abstract": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep th",
-      "url": "https://arxiv.org/abs/2612.04363v1"
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "date": "2026-12-03",
+      "id": "2612.06308v1",
+      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
+      "url": "https://arxiv.org/abs/2612.06308v1"
     },
     {
-      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
-      "date": "2026-12-02",
-      "id": "2612.04360v1",
-      "abstract": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action q",
-      "url": "https://arxiv.org/abs/2612.04360v1"
+      "title": "Agentic Policies: A Tutorial",
+      "date": "2026-12-03",
+      "id": "2612.06301v1",
+      "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But",
+      "url": "https://arxiv.org/abs/2612.06301v1"
+    },
+    {
+      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+      "date": "2026-12-03",
+      "id": "2612.06317v1",
+      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglem",
+      "url": "https://arxiv.org/abs/2612.06317v1"
+    },
+    {
+      "title": "Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion",
+      "date": "2026-12-03",
+      "id": "2612.06272v1",
+      "abstract": "Soft slender mobile robots locomote through distributed body deformation and interaction with environment, yet conventional rod formulations do not explicitly relate these deformations to the resultin",
+      "url": "https://arxiv.org/abs/2612.06272v1"
+    },
+    {
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "date": "2026-12-03",
+      "id": "2612.06258v1",
+      "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their",
+      "url": "https://arxiv.org/abs/2612.06258v1"
+    },
+    {
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "date": "2026-12-03",
+      "id": "2612.06315v1",
+      "abstract": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt",
+      "url": "https://arxiv.org/abs/2612.06315v1"
+    },
+    {
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "date": "2026-12-03",
+      "id": "2612.06311v1",
+      "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
+      "url": "https://arxiv.org/abs/2612.06311v1"
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "date": "2026-12-03",
+      "id": "2612.06312v1",
+      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
+      "url": "https://arxiv.org/abs/2612.06312v1"
+    },
+    {
+      "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+      "date": "2026-12-03",
+      "id": "2612.06300v1",
+      "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but ",
+      "url": "https://arxiv.org/abs/2612.06300v1"
     }
   ]
 }
