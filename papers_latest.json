@@ -1,147 +1,133 @@
 {
-  "updated": "2026-12-06 08:21 UTC",
-  "total": 20,
+  "updated": "2026-12-07 09:12 UTC",
+  "total": 18,
   "today_count": 0,
   "papers": [
     {
-      "title": "Agentic Geometric Perception",
-      "date": "2026-12-03",
-      "id": "2612.06322v1",
-      "abstract": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
-      "url": "https://arxiv.org/abs/2612.06322v1"
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "date": "2026-12-04",
+      "id": "2612.07985v1",
+      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
+      "url": "https://arxiv.org/abs/2612.07985v1"
     },
     {
-      "title": "Linear? Representation? Hypothesis?",
-      "date": "2026-12-03",
-      "id": "2612.06321v1",
-      "abstract": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
-      "url": "https://arxiv.org/abs/2612.06321v1"
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "date": "2026-12-04",
+      "id": "2612.07984v1",
+      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
+      "url": "https://arxiv.org/abs/2612.07984v1"
     },
     {
-      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-      "date": "2026-12-03",
-      "id": "2612.06320v1",
-      "abstract": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con",
-      "url": "https://arxiv.org/abs/2612.06320v1"
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "date": "2026-12-04",
+      "id": "2612.07983v1",
+      "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geom",
+      "url": "https://arxiv.org/abs/2612.07983v1"
     },
     {
-      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
-      "date": "2026-12-03",
-      "id": "2612.06306v1",
-      "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric ne",
-      "url": "https://arxiv.org/abs/2612.06306v1"
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "date": "2026-12-04",
+      "id": "2612.07941v1",
+      "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+      "url": "https://arxiv.org/abs/2612.07941v1"
     },
     {
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "date": "2026-12-03",
-      "id": "2612.06297v1",
-      "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interac",
-      "url": "https://arxiv.org/abs/2612.06297v1"
+      "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+      "date": "2026-12-04",
+      "id": "2612.07877v1",
+      "abstract": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual enc",
+      "url": "https://arxiv.org/abs/2612.07877v1"
     },
     {
-      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
-      "date": "2026-12-03",
-      "id": "2612.06237v1",
-      "abstract": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tra",
-      "url": "https://arxiv.org/abs/2612.06237v1"
+      "title": "Vehicle Platoon Control with Obstacle Avoidance and Practical String Stability",
+      "date": "2026-12-04",
+      "id": "2612.07859v1",
+      "abstract": "This paper addresses trajectory tracking, formation regulation, and cruising velocity consensus for vehicle platoons navigating around fixed obstacles under bounded disturbances. Ensuring safe obstacl",
+      "url": "https://arxiv.org/abs/2612.07859v1"
     },
     {
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "date": "2026-12-03",
-      "id": "2612.06304v1",
-      "abstract": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
-      "url": "https://arxiv.org/abs/2612.06304v1"
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "date": "2026-12-04",
+      "id": "2612.07980v1",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
+      "url": "https://arxiv.org/abs/2612.07980v1"
     },
     {
-      "title": "Learning to Learn Experiential Knowledge",
-      "date": "2026-12-03",
-      "id": "2612.06319v1",
-      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
-      "url": "https://arxiv.org/abs/2612.06319v1"
+      "title": "Using a new class of group closure on the Cayley Isomorphism problem",
+      "date": "2026-12-04",
+      "id": "2612.07956v1",
+      "abstract": "We use the class of $5/2$-groups to solve the Cayley Isomorphism problem for several important families of groups. This class of permutation groups, previously introduced by the first author, was insp",
+      "url": "https://arxiv.org/abs/2612.07956v1"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "date": "2026-12-03",
-      "id": "2612.06318v1",
-      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-      "url": "https://arxiv.org/abs/2612.06318v1"
+      "title": "A Simple World Action Model",
+      "date": "2026-12-04",
+      "id": "2612.07966v1",
+      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs o",
+      "url": "https://arxiv.org/abs/2612.07966v1"
     },
     {
-      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
-      "date": "2026-12-03",
-      "id": "2612.06188v1",
-      "abstract": "Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication. They are capturing the interest of researchers and industr",
-      "url": "https://arxiv.org/abs/2612.06188v1"
+      "title": "Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming",
+      "date": "2026-12-04",
+      "id": "2612.07912v1",
+      "abstract": "Integrated sensing and communication (ISAC) has emerged as a key enabling technology for future 6G networks. However, despite significant progress in ISAC system design, the robustness of the sensing ",
+      "url": "https://arxiv.org/abs/2612.07912v1"
     },
     {
-      "title": "Fast GDOP-Aware GNSS/LEO Measurement Selection via Cached Tetrahedral-Volume Geometry",
-      "date": "2026-12-03",
-      "id": "2612.06152v1",
-      "abstract": "Redundant Global Navigation Satellite System (GNSS) and emerging Low Earth Orbit Positioning, Navigation, and Timing (LEO PNT) architectures can provide substantially more range measurements than requ",
-      "url": "https://arxiv.org/abs/2612.06152v1"
+      "title": "Solivagant Planets with Moons as Interstellar Vessels of Life",
+      "date": "2026-12-04",
+      "id": "2612.07878v1",
+      "abstract": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass",
+      "url": "https://arxiv.org/abs/2612.07878v1"
     },
     {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "date": "2026-12-03",
-      "id": "2612.06308v1",
-      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
-      "url": "https://arxiv.org/abs/2612.06308v1"
+      "title": "Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition",
+      "date": "2026-12-04",
+      "id": "2612.07820v1",
+      "abstract": "For mobile manipulators operating in geometrically crowded workspaces, perception-driven control barrier functions (CBFs) face a representation problem: dense point clouds produce many redundant const",
+      "url": "https://arxiv.org/abs/2612.07820v1"
     },
     {
-      "title": "Agentic Policies: A Tutorial",
-      "date": "2026-12-03",
-      "id": "2612.06301v1",
-      "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But",
-      "url": "https://arxiv.org/abs/2612.06301v1"
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "date": "2026-12-04",
+      "id": "2612.07926v1",
+      "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
+      "url": "https://arxiv.org/abs/2612.07926v1"
     },
     {
-      "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
-      "date": "2026-12-03",
-      "id": "2612.06317v1",
-      "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglem",
-      "url": "https://arxiv.org/abs/2612.06317v1"
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "date": "2026-12-04",
+      "id": "2612.07902v1",
+      "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high c",
+      "url": "https://arxiv.org/abs/2612.07902v1"
     },
     {
-      "title": "Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion",
-      "date": "2026-12-03",
-      "id": "2612.06272v1",
-      "abstract": "Soft slender mobile robots locomote through distributed body deformation and interaction with environment, yet conventional rod formulations do not explicitly relate these deformations to the resultin",
-      "url": "https://arxiv.org/abs/2612.06272v1"
+      "title": "A symmetry-based principle for non-Hermitian Dirac cone flattening",
+      "date": "2026-12-04",
+      "id": "2612.07977v1",
+      "abstract": "Tuning the velocity of a Dirac cone to zero, as at the magic angle of twisted bilayer graphene, is a central route to flat bands, and in Hermitian systems symmetry fixes how many parameters this requi",
+      "url": "https://arxiv.org/abs/2612.07977v1"
     },
     {
-      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
-      "date": "2026-12-03",
-      "id": "2612.06258v1",
-      "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their",
-      "url": "https://arxiv.org/abs/2612.06258v1"
+      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+      "date": "2026-12-04",
+      "id": "2612.07982v1",
+      "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim",
+      "url": "https://arxiv.org/abs/2612.07982v1"
     },
     {
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "date": "2026-12-03",
-      "id": "2612.06315v1",
-      "abstract": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt",
-      "url": "https://arxiv.org/abs/2612.06315v1"
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "date": "2026-12-04",
+      "id": "2612.07981v1",
+      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming lon",
+      "url": "https://arxiv.org/abs/2612.07981v1"
     },
     {
-      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-      "date": "2026-12-03",
-      "id": "2612.06311v1",
-      "abstract": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
-      "url": "https://arxiv.org/abs/2612.06311v1"
-    },
-    {
-      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-      "date": "2026-12-03",
-      "id": "2612.06312v1",
-      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
-      "url": "https://arxiv.org/abs/2612.06312v1"
-    },
-    {
-      "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
-      "date": "2026-12-03",
-      "id": "2612.06300v1",
-      "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but ",
-      "url": "https://arxiv.org/abs/2612.06300v1"
+      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
+      "date": "2026-12-04",
+      "id": "2612.07965v1",
+      "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handf",
+      "url": "https://arxiv.org/abs/2612.07965v1"
     }
   ]
 }
