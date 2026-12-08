@@ -1,133 +1,119 @@
 {
-  "updated": "2026-12-07 09:12 UTC",
-  "total": 18,
+  "updated": "2026-12-08 11:27 UTC",
+  "total": 16,
   "today_count": 0,
   "papers": [
     {
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-      "date": "2026-12-04",
-      "id": "2612.07985v1",
-      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
-      "url": "https://arxiv.org/abs/2612.07985v1"
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "date": "2026-12-07",
+      "id": "2612.11716v1",
+      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+      "url": "https://arxiv.org/abs/2612.11716v1"
     },
     {
-      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-      "date": "2026-12-04",
-      "id": "2612.07984v1",
-      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
-      "url": "https://arxiv.org/abs/2612.07984v1"
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "date": "2026-12-07",
+      "id": "2612.11717v1",
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+      "url": "https://arxiv.org/abs/2612.11717v1"
     },
     {
-      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-      "date": "2026-12-04",
-      "id": "2612.07983v1",
-      "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geom",
-      "url": "https://arxiv.org/abs/2612.07983v1"
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "date": "2026-12-07",
+      "id": "2612.11715v1",
+      "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory",
+      "url": "https://arxiv.org/abs/2612.11715v1"
     },
     {
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "date": "2026-12-04",
-      "id": "2612.07941v1",
-      "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
-      "url": "https://arxiv.org/abs/2612.07941v1"
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "date": "2026-12-07",
+      "id": "2612.11687v1",
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
+      "url": "https://arxiv.org/abs/2612.11687v1"
     },
     {
-      "title": "EIDORA: The Embedding Space Explorer for Collection Data",
-      "date": "2026-12-04",
-      "id": "2612.07877v1",
-      "abstract": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual enc",
-      "url": "https://arxiv.org/abs/2612.07877v1"
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "date": "2026-12-07",
+      "id": "2612.11683v1",
+      "abstract": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instr",
+      "url": "https://arxiv.org/abs/2612.11683v1"
     },
     {
-      "title": "Vehicle Platoon Control with Obstacle Avoidance and Practical String Stability",
-      "date": "2026-12-04",
-      "id": "2612.07859v1",
-      "abstract": "This paper addresses trajectory tracking, formation regulation, and cruising velocity consensus for vehicle platoons navigating around fixed obstacles under bounded disturbances. Ensuring safe obstacl",
-      "url": "https://arxiv.org/abs/2612.07859v1"
+      "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+      "date": "2026-12-07",
+      "id": "2612.11671v1",
+      "abstract": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordin",
+      "url": "https://arxiv.org/abs/2612.11671v1"
     },
     {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-      "date": "2026-12-04",
-      "id": "2612.07980v1",
-      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
-      "url": "https://arxiv.org/abs/2612.07980v1"
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "date": "2026-12-07",
+      "id": "2612.11710v1",
+      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
+      "url": "https://arxiv.org/abs/2612.11710v1"
     },
     {
-      "title": "Using a new class of group closure on the Cayley Isomorphism problem",
-      "date": "2026-12-04",
-      "id": "2612.07956v1",
-      "abstract": "We use the class of $5/2$-groups to solve the Cayley Isomorphism problem for several important families of groups. This class of permutation groups, previously introduced by the first author, was insp",
-      "url": "https://arxiv.org/abs/2612.07956v1"
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "date": "2026-12-07",
+      "id": "2612.11709v1",
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na",
+      "url": "https://arxiv.org/abs/2612.11709v1"
     },
     {
-      "title": "A Simple World Action Model",
-      "date": "2026-12-04",
-      "id": "2612.07966v1",
-      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs o",
-      "url": "https://arxiv.org/abs/2612.07966v1"
+      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+      "date": "2026-12-07",
+      "id": "2612.11706v1",
+      "abstract": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener",
+      "url": "https://arxiv.org/abs/2612.11706v1"
     },
     {
-      "title": "Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming",
-      "date": "2026-12-04",
-      "id": "2612.07912v1",
-      "abstract": "Integrated sensing and communication (ISAC) has emerged as a key enabling technology for future 6G networks. However, despite significant progress in ISAC system design, the robustness of the sensing ",
-      "url": "https://arxiv.org/abs/2612.07912v1"
+      "title": "Low-overhead quantum memories with higher-weight stabilizers",
+      "date": "2026-12-07",
+      "id": "2612.11714v1",
+      "abstract": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuri",
+      "url": "https://arxiv.org/abs/2612.11714v1"
     },
     {
-      "title": "Solivagant Planets with Moons as Interstellar Vessels of Life",
-      "date": "2026-12-04",
-      "id": "2612.07878v1",
-      "abstract": "Theory and observations suggest that a large number of solivagant (free-floating) planets roam the Galaxy without being gravitationally attached to any host star. Planets detached through stellar mass",
-      "url": "https://arxiv.org/abs/2612.07878v1"
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "date": "2026-12-07",
+      "id": "2612.11705v1",
+      "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within po",
+      "url": "https://arxiv.org/abs/2612.11705v1"
     },
     {
-      "title": "Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition",
-      "date": "2026-12-04",
-      "id": "2612.07820v1",
-      "abstract": "For mobile manipulators operating in geometrically crowded workspaces, perception-driven control barrier functions (CBFs) face a representation problem: dense point clouds produce many redundant const",
-      "url": "https://arxiv.org/abs/2612.07820v1"
+      "title": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
+      "date": "2026-12-07",
+      "id": "2612.11640v1",
+      "abstract": "This paper proposes a deep reinforcement learning (DRL) framework for joint optimization in active reconfigurable intelligent surface (RIS)-assisted terrestrial--non-terrestrial (TN--NTN) networks. A ",
+      "url": "https://arxiv.org/abs/2612.11640v1"
     },
     {
-      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-      "date": "2026-12-04",
-      "id": "2612.07926v1",
-      "abstract": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
-      "url": "https://arxiv.org/abs/2612.07926v1"
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "date": "2026-12-07",
+      "id": "2612.11628v1",
+      "abstract": "Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remai",
+      "url": "https://arxiv.org/abs/2612.11628v1"
     },
     {
-      "title": "CENT$: Cost-Efficient Token Serving at Scale",
-      "date": "2026-12-04",
-      "id": "2612.07902v1",
-      "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high c",
-      "url": "https://arxiv.org/abs/2612.07902v1"
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "date": "2026-12-07",
+      "id": "2612.11702v1",
+      "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode",
+      "url": "https://arxiv.org/abs/2612.11702v1"
     },
     {
-      "title": "A symmetry-based principle for non-Hermitian Dirac cone flattening",
-      "date": "2026-12-04",
-      "id": "2612.07977v1",
-      "abstract": "Tuning the velocity of a Dirac cone to zero, as at the magic angle of twisted bilayer graphene, is a central route to flat bands, and in Hermitian systems symmetry fixes how many parameters this requi",
-      "url": "https://arxiv.org/abs/2612.07977v1"
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "date": "2026-12-07",
+      "id": "2612.11688v1",
+      "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
+      "url": "https://arxiv.org/abs/2612.11688v1"
     },
     {
-      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
-      "date": "2026-12-04",
-      "id": "2612.07982v1",
-      "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim",
-      "url": "https://arxiv.org/abs/2612.07982v1"
-    },
-    {
-      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
-      "date": "2026-12-04",
-      "id": "2612.07981v1",
-      "abstract": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming lon",
-      "url": "https://arxiv.org/abs/2612.07981v1"
-    },
-    {
-      "title": "Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders",
-      "date": "2026-12-04",
-      "id": "2612.07965v1",
-      "abstract": "The essential low-energy physics of the copper-oxide compounds that exhibit high-temperature superconductivity is widely believed to be governed by effective single-band Hamiltonians with only a handf",
-      "url": "https://arxiv.org/abs/2612.07965v1"
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "date": "2026-12-07",
+      "id": "2612.11708v1",
+      "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and gr",
+      "url": "https://arxiv.org/abs/2612.11708v1"
     }
   ]
 }
