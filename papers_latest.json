@@ -1,119 +1,154 @@
 {
-  "updated": "2026-12-08 11:27 UTC",
-  "total": 16,
+  "updated": "2026-12-09 12:08 UTC",
+  "total": 21,
   "today_count": 0,
   "papers": [
     {
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "date": "2026-12-07",
-      "id": "2612.11716v1",
-      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
-      "url": "https://arxiv.org/abs/2612.11716v1"
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "date": "2026-12-08",
+      "id": "2612.13701v1",
+      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions",
+      "url": "https://arxiv.org/abs/2612.13701v1"
     },
     {
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "date": "2026-12-07",
-      "id": "2612.11717v1",
-      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
-      "url": "https://arxiv.org/abs/2612.11717v1"
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "date": "2026-12-08",
+      "id": "2612.13700v1",
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ",
+      "url": "https://arxiv.org/abs/2612.13700v1"
     },
     {
-      "title": "LoopViM: Looped Visual Memory Transformer",
-      "date": "2026-12-07",
-      "id": "2612.11715v1",
-      "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory",
-      "url": "https://arxiv.org/abs/2612.11715v1"
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "date": "2026-12-08",
+      "id": "2612.13699v1",
+      "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, e",
+      "url": "https://arxiv.org/abs/2612.13699v1"
     },
     {
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "date": "2026-12-07",
-      "id": "2612.11687v1",
-      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
-      "url": "https://arxiv.org/abs/2612.11687v1"
+      "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+      "date": "2026-12-08",
+      "id": "2612.13578v1",
+      "abstract": "A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions",
+      "url": "https://arxiv.org/abs/2612.13578v1"
     },
     {
-      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
-      "date": "2026-12-07",
-      "id": "2612.11683v1",
-      "abstract": "Despite rapid progress in indoor vision-and-language navigation (VLN), its aerial counterpart remains more challenging and underexplored. Unmanned aerial vehicles (UAVs) must interpret free-form instr",
-      "url": "https://arxiv.org/abs/2612.11683v1"
+      "title": "Extended Coherent Integration for GNSS Signal Acquisition Under Unknown Sign Transitions via Recursive Gray-Code Multi-Hypothesis",
+      "date": "2026-12-08",
+      "id": "2612.13553v1",
+      "abstract": "Long coherent integration is an efficient way to increase global navigation satellite system (GNSS) acquisition sensitivity, but secondary-code or data sign transitions complicate coherent integration",
+      "url": "https://arxiv.org/abs/2612.13553v1"
     },
     {
-      "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
-      "date": "2026-12-07",
-      "id": "2612.11671v1",
-      "abstract": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordin",
-      "url": "https://arxiv.org/abs/2612.11671v1"
+      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "date": "2026-12-08",
+      "id": "2612.13513v1",
+      "abstract": "Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additi",
+      "url": "https://arxiv.org/abs/2612.13513v1"
     },
     {
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "date": "2026-12-07",
-      "id": "2612.11710v1",
-      "abstract": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
-      "url": "https://arxiv.org/abs/2612.11710v1"
+      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+      "date": "2026-12-08",
+      "id": "2612.13697v1",
+      "abstract": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provid",
+      "url": "https://arxiv.org/abs/2612.13697v1"
     },
     {
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-      "date": "2026-12-07",
-      "id": "2612.11709v1",
-      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na",
-      "url": "https://arxiv.org/abs/2612.11709v1"
+      "title": "Streaming Speech Generation over CXL Shared Memory",
+      "date": "2026-12-08",
+      "id": "2612.13683v1",
+      "abstract": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for onl",
+      "url": "https://arxiv.org/abs/2612.13683v1"
     },
     {
-      "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
-      "date": "2026-12-07",
-      "id": "2612.11706v1",
-      "abstract": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener",
-      "url": "https://arxiv.org/abs/2612.11706v1"
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "date": "2026-12-08",
+      "id": "2612.13645v1",
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc",
+      "url": "https://arxiv.org/abs/2612.13645v1"
     },
     {
-      "title": "Low-overhead quantum memories with higher-weight stabilizers",
-      "date": "2026-12-07",
-      "id": "2612.11714v1",
-      "abstract": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuri",
-      "url": "https://arxiv.org/abs/2612.11714v1"
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "date": "2026-12-08",
+      "id": "2612.13613v1",
+      "abstract": "Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource",
+      "url": "https://arxiv.org/abs/2612.13613v1"
     },
     {
-      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
-      "date": "2026-12-07",
-      "id": "2612.11705v1",
-      "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within po",
-      "url": "https://arxiv.org/abs/2612.11705v1"
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "date": "2026-12-08",
+      "id": "2612.13611v1",
+      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, m",
+      "url": "https://arxiv.org/abs/2612.13611v1"
     },
     {
-      "title": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
-      "date": "2026-12-07",
-      "id": "2612.11640v1",
-      "abstract": "This paper proposes a deep reinforcement learning (DRL) framework for joint optimization in active reconfigurable intelligent surface (RIS)-assisted terrestrial--non-terrestrial (TN--NTN) networks. A ",
-      "url": "https://arxiv.org/abs/2612.11640v1"
+      "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs",
+      "date": "2026-12-08",
+      "id": "2612.13635v1",
+      "abstract": "How does information spread through a dynamic network of moving particles? We study this question for a system of $N$ interacting diffusions on a compact $d$-dimensional Riemannian manifold of unit vo",
+      "url": "https://arxiv.org/abs/2612.13635v1"
     },
     {
-      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
-      "date": "2026-12-07",
-      "id": "2612.11628v1",
-      "abstract": "Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs), yet developing 3D spatial understanding and using it to guide action generation remai",
-      "url": "https://arxiv.org/abs/2612.11628v1"
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "date": "2026-12-08",
+      "id": "2612.13684v1",
+      "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
+      "url": "https://arxiv.org/abs/2612.13684v1"
     },
     {
-      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-      "date": "2026-12-07",
-      "id": "2612.11702v1",
-      "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode",
-      "url": "https://arxiv.org/abs/2612.11702v1"
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "date": "2026-12-08",
+      "id": "2612.13678v1",
+      "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
+      "url": "https://arxiv.org/abs/2612.13678v1"
     },
     {
-      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "date": "2026-12-07",
-      "id": "2612.11688v1",
-      "abstract": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
-      "url": "https://arxiv.org/abs/2612.11688v1"
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "date": "2026-12-08",
+      "id": "2612.13673v1",
+      "abstract": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f",
+      "url": "https://arxiv.org/abs/2612.13673v1"
     },
     {
-      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
-      "date": "2026-12-07",
-      "id": "2612.11708v1",
-      "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and gr",
-      "url": "https://arxiv.org/abs/2612.11708v1"
+      "title": "ITEM-x: Uniquely Optimal Acceleration via Sharp Zero-Chains",
+      "date": "2026-12-08",
+      "id": "2612.13685v1",
+      "abstract": "We introduce ITEM-x, a family of anytime-optimal fixed-step first-order methods for the final squared distance to a minimizer. We construct sharp zero-chains and show that no fixed-step or adaptive gr",
+      "url": "https://arxiv.org/abs/2612.13685v1"
+    },
+    {
+      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+      "date": "2026-12-08",
+      "id": "2612.13693v1",
+      "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present t",
+      "url": "https://arxiv.org/abs/2612.13693v1"
+    },
+    {
+      "title": "Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA",
+      "date": "2026-12-08",
+      "id": "2612.13688v1",
+      "abstract": "LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case",
+      "url": "https://arxiv.org/abs/2612.13688v1"
+    },
+    {
+      "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
+      "date": "2026-12-08",
+      "id": "2612.13680v1",
+      "abstract": "The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content. For decades, only the dispersion along the line of sight ",
+      "url": "https://arxiv.org/abs/2612.13680v1"
+    },
+    {
+      "title": "Dynamic Edge Orientation in Iterated Logarithmic Time",
+      "date": "2026-12-08",
+      "id": "2612.13679v1",
+      "abstract": "We study dynamic edge orientation in a graph on $n$ vertices that starts empty and undergoes a sequence of edge insertions and deletions while its arboricity stays at most $α$. The goal is to keep the",
+      "url": "https://arxiv.org/abs/2612.13679v1"
+    },
+    {
+      "title": "New Subfactors from Sieving Forests",
+      "date": "2026-12-08",
+      "id": "2612.13671v1",
+      "abstract": "We develop a systematic classification theory for exchange relation planar algebras. At the critical rank six, we discover infinitely many new infinite depth subfactors. A central result is the equiva",
+      "url": "https://arxiv.org/abs/2612.13671v1"
     }
   ]
 }
