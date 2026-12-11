@@ -1,175 +1,126 @@
 {
-  "updated": "2026-12-10 14:55 UTC",
-  "total": 24,
+  "updated": "2026-12-11 15:55 UTC",
+  "total": 17,
   "today_count": 0,
   "papers": [
     {
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "date": "2026-12-09",
-      "id": "2612.15491v1",
-      "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis",
-      "url": "https://arxiv.org/abs/2612.15491v1"
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "date": "2026-12-10",
+      "id": "2612.17347v1",
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
+      "url": "https://arxiv.org/abs/2612.17347v1"
     },
     {
-      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-      "date": "2026-12-09",
-      "id": "2612.15490v1",
-      "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-t",
-      "url": "https://arxiv.org/abs/2612.15490v1"
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "date": "2026-12-10",
+      "id": "2612.17346v1",
+      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet",
+      "url": "https://arxiv.org/abs/2612.17346v1"
     },
     {
-      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-      "date": "2026-12-09",
-      "id": "2612.15489v1",
-      "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent th",
-      "url": "https://arxiv.org/abs/2612.15489v1"
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "date": "2026-12-10",
+      "id": "2612.17345v1",
+      "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit met",
+      "url": "https://arxiv.org/abs/2612.17345v1"
     },
     {
-      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-      "date": "2026-12-09",
-      "id": "2612.15352v1",
-      "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting co",
-      "url": "https://arxiv.org/abs/2612.15352v1"
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "date": "2026-12-10",
+      "id": "2612.17331v1",
+      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypo",
+      "url": "https://arxiv.org/abs/2612.17331v1"
     },
     {
-      "title": "VolGauss: Learning Compact Gaussian Representations for Interactive Volume Visualization",
-      "date": "2026-12-09",
-      "id": "2612.15337v1",
-      "abstract": "Interactive volume visualization requires a representation that renders efficiently during camera navigation and adapts rapidly to transfer-function (TF) edits. Existing Gaussian approaches either fit",
-      "url": "https://arxiv.org/abs/2612.15337v1"
+      "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+      "date": "2026-12-10",
+      "id": "2612.17317v1",
+      "abstract": "Whole-body motion tracking serves as a core foundation for humanoid motor skills and control. Yet as humanoid hardware diversifies rapidly, existing trackers still require per-robot training, motivati",
+      "url": "https://arxiv.org/abs/2612.17317v1"
     },
     {
-      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-      "date": "2026-12-09",
-      "id": "2612.15307v1",
-      "abstract": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synth",
-      "url": "https://arxiv.org/abs/2612.15307v1"
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "date": "2026-12-10",
+      "id": "2612.17206v1",
+      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave",
+      "url": "https://arxiv.org/abs/2612.17206v1"
     },
     {
-      "title": "One Wheel Is Enough: Control Strategies for the 3+1 Actuator Architecture Across Small Satellite Mission Profiles",
-      "date": "2026-12-09",
-      "id": "2612.15492v1",
-      "abstract": "Small satellites commonly employ either magnetorquers alone or a full reaction-wheel set for attitude control, leaving intermediate actuator architectures comparatively unexplored. This paper investig",
-      "url": "https://arxiv.org/abs/2612.15492v1"
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "date": "2026-12-10",
+      "id": "2612.17342v1",
+      "abstract": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately",
+      "url": "https://arxiv.org/abs/2612.17342v1"
     },
     {
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "date": "2026-12-09",
-      "id": "2612.15487v1",
-      "abstract": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
-      "url": "https://arxiv.org/abs/2612.15487v1"
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "date": "2026-12-10",
+      "id": "2612.17334v1",
+      "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they ",
+      "url": "https://arxiv.org/abs/2612.17334v1"
     },
     {
-      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-      "date": "2026-12-09",
-      "id": "2612.15486v1",
-      "abstract": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ult",
-      "url": "https://arxiv.org/abs/2612.15486v1"
+      "title": "Learning Vacancy Flow Fields for Clearance-Aware Online 3D Navigation with Directional Continuity",
+      "date": "2026-12-10",
+      "id": "2612.16977v1",
+      "abstract": "Online robot navigation in complex 3D environments requires sufficient obstacle clearance while maintaining directional continuity for reliable motion execution. In this paper, we introduce Vacancy Fl",
+      "url": "https://arxiv.org/abs/2612.16977v1"
     },
     {
-      "title": "On the science of autonomous research and discovery I",
-      "date": "2026-12-09",
-      "id": "2612.15488v1",
-      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o",
-      "url": "https://arxiv.org/abs/2612.15488v1"
+      "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+      "date": "2026-12-10",
+      "id": "2612.16950v1",
+      "abstract": "Scene graphs provide an efficient and expressive representation for robot task planning and navigation in large-scale field deployments. By embedding both semantics and traversability information, eff",
+      "url": "https://arxiv.org/abs/2612.16950v1"
     },
     {
-      "title": "Predictive Initialization of Finite-State Controllers for POMDPs",
-      "date": "2026-12-09",
-      "id": "2612.15300v1",
-      "abstract": "In partially observable Markov decision processes (POMDPs), optimal planning requires information from past observations and actions. To avoid the prohibitive cost of planning over all possible histor",
-      "url": "https://arxiv.org/abs/2612.15300v1"
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "date": "2026-12-10",
+      "id": "2612.17324v1",
+      "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
+      "url": "https://arxiv.org/abs/2612.17324v1"
     },
     {
-      "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
-      "date": "2026-12-09",
-      "id": "2612.15247v1",
-      "abstract": "Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, n",
-      "url": "https://arxiv.org/abs/2612.15247v1"
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "date": "2026-12-10",
+      "id": "2612.17326v1",
+      "abstract": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu",
+      "url": "https://arxiv.org/abs/2612.17326v1"
     },
     {
-      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-      "date": "2026-12-09",
-      "id": "2612.15479v1",
-      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering an",
-      "url": "https://arxiv.org/abs/2612.15479v1"
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "date": "2026-12-10",
+      "id": "2612.17232v1",
+      "abstract": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these need",
+      "url": "https://arxiv.org/abs/2612.17232v1"
     },
     {
-      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-      "date": "2026-12-09",
-      "id": "2612.15470v1",
-      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads",
-      "url": "https://arxiv.org/abs/2612.15470v1"
+      "title": "A close look at a colliding starburst pair at cosmic noon with ALMA and JWST. I. Smooth and compact gaseous disks with signs of starburst-driven feedback",
+      "date": "2026-12-10",
+      "id": "2612.17218v1",
+      "abstract": "Major mergers are expected to trigger starbursts and accelerate galaxy mass assembly, yet their spatially resolved effects and the mechanisms triggering starbursts at z>1 remain poorly understood. We ",
+      "url": "https://arxiv.org/abs/2612.17218v1"
     },
     {
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
-      "date": "2026-12-09",
-      "id": "2612.15424v1",
-      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans,",
-      "url": "https://arxiv.org/abs/2612.15424v1"
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "date": "2026-12-10",
+      "id": "2612.17333v1",
+      "abstract": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ",
+      "url": "https://arxiv.org/abs/2612.17333v1"
     },
     {
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
-      "date": "2026-12-09",
-      "id": "2612.15351v1",
-      "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcem",
-      "url": "https://arxiv.org/abs/2612.15351v1"
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "date": "2026-12-10",
+      "id": "2612.17336v1",
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
+      "url": "https://arxiv.org/abs/2612.17336v1"
     },
     {
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "date": "2026-12-09",
-      "id": "2612.15277v1",
-      "abstract": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using t",
-      "url": "https://arxiv.org/abs/2612.15277v1"
-    },
-    {
-      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
-      "date": "2026-12-09",
-      "id": "2612.15210v1",
-      "abstract": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little m",
-      "url": "https://arxiv.org/abs/2612.15210v1"
-    },
-    {
-      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-      "date": "2026-12-09",
-      "id": "2612.15445v1",
-      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an i",
-      "url": "https://arxiv.org/abs/2612.15445v1"
-    },
-    {
-      "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
-      "date": "2026-12-09",
-      "id": "2612.15419v1",
-      "abstract": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames ",
-      "url": "https://arxiv.org/abs/2612.15419v1"
-    },
-    {
-      "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
-      "date": "2026-12-09",
-      "id": "2612.15480v1",
-      "abstract": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment i",
-      "url": "https://arxiv.org/abs/2612.15480v1"
-    },
-    {
-      "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
-      "date": "2026-12-09",
-      "id": "2612.15478v1",
-      "abstract": "We propose a new strategy for probing high-frequency gravitational waves (GWs) through their conversion into electromagnetic radiation in the microscopic electric fields of atoms, opening the possibil",
-      "url": "https://arxiv.org/abs/2612.15478v1"
-    },
-    {
-      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-      "date": "2026-12-09",
-      "id": "2612.15485v1",
-      "abstract": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, ei",
-      "url": "https://arxiv.org/abs/2612.15485v1"
-    },
-    {
-      "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
-      "date": "2026-12-09",
-      "id": "2612.15484v1",
-      "abstract": "In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge. W",
-      "url": "https://arxiv.org/abs/2612.15484v1"
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "date": "2026-12-10",
+      "id": "2612.17344v1",
+      "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k",
+      "url": "https://arxiv.org/abs/2612.17344v1"
     }
   ]
 }
